@@ -1,11 +1,11 @@
 - Who is building the admin / managing the data structure?
 - Are there any special hosting requirements? Who is responsible for server maintenance?
 - What exactly is the deliverable? Do we send over production ready files? Do we commit to a shared repo? Do we upload and deploy changes directly to the sever?
-- What would the ongoing development process look like? Would we have a development site? Who is responsible for deploying new updates to the site?
-- Is the API goings be using authentication?
+- What would the ongoing development process look like? Would we have a development site? Who is responsible for deploying new updates to production?
 - Are you going to be writing to the API, or is this project read only?
-- How, if applicable, are taxonomies going to be used?
+- Is the API goings be using authentication?
 - Are you using localization? Are there other languages that you’re going to support?
 - Do you need server-side rendering?
 - In the wireframes / scope doc it mentions Yoast, why?
+- How, if applicable, are taxonomies going to be used?
 
