@@ -10,6 +10,20 @@
 - In the wireframes / scope doc it mentions Yoast, why?
 - What level of tracking are we looking for in Google Analytics, are we integrating event tracking for specific actions?
 - How, if applicable, are taxonomies going to be used?
+- In the wireframes it says that the phone number in the main menu varies by region, what are the rules for this functionality?
+- How are parent / child relationships defined within the platform? For example, how are the breadcrumb links being managed on the data side?
+- How is the email list being managed (mailchimp?)
+- Author page in the wires includes number of visits? Are we writing to the API to update this metric? Is this really necessary?
+- The wires include an embedded Go to Webinar form, we will likely want to use the API for this functionality so we can more easily manage the success state, and present the confirmation screen. We will need API credentials for this functionality.
+
+Content types:
+1. Pages
+1. Case studies
+1. Resources (Webinar, Whitepaper, e-book, blog)
+1. Authors (content authors)
+1. Testimonials
+1. Presenters / employees (for webinar landing pages)
+
 
 1:00pm. call with Shauna with questions for the demo.
 
