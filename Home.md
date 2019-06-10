@@ -18,6 +18,9 @@
 - Hubspot form integration on the single webinar page: this feature may need to be tested before implemented. I'm not sure how HUB Spot tracks users / how we would hide the form if the user is "known" to HUB Spot. How are cookies managed for each video? Is it a one-and-done approach, or does the user have to signup (with HUB Spot) for each individual webinar?
 - Interactive transcript: is this a feature of the Wistia player, or something that would need to be built from scratch?
 - Become a partner and partner detail view are empty in the provided wires
+- How are events managed (seen on the company overview wires)? Is this a third-party integration, of something managed on-site? 
+- Career has a reference to k.com: is this something that we would be linking the user out to? Or is this an API integration to serve the form to the user?
+
 
 Content types:
 1. Pages
@@ -27,6 +30,7 @@ Content types:
 1. Testimonials
 1. Presenters / employees (for webinar landing pages)
 1. Partners
+1. White paper
 
 Integrations
 1. Kentico Cloud
