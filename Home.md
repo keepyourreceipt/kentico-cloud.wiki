@@ -1,0 +1,7 @@
+- Is the API goings be using authentication?
+- Are you going to be writing to the API, or is this project read only?
+- How, if applicable, are taxonomies going to be used?
+- Are you using localization? Are there other languages that you’re going to support?
+- Who is building the admin?
+- Do you need server-side rendering?
+- In the wireframes / scope doc it mentions Yoast, why?
