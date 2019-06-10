@@ -23,6 +23,7 @@
 - The wires include a look for the trial signup process: this currently appears to be on a different URL (app. sub-domain), what is the scope of work and deliverable for app. sub-domain wires?
 - Technical requirements: I'm not sure what #3 under Customization is referring to: "social posts can be designated for relevant pages"
 - If Disqus embed is being served via iframe, we may not have access to adjust styles: this will need additional review
+- I saw the timeline, but I didn't see a breakdown of what constitutes a primary, secondary, or tertiary page. Is there a list of exactly what is required to go live when?
 
 
 Content types:
