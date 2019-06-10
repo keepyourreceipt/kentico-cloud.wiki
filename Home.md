@@ -15,6 +15,9 @@
 - How is the email list being managed (mailchimp?)
 - Author page in the wires includes number of visits? Are we writing to the API to update this metric? Is this really necessary?
 - The wires include an embedded Go to Webinar form, we will likely want to use the API for this functionality so we can more easily manage the success state, and present the confirmation screen. We will need API credentials for this functionality.
+- Hubspot form integration on the single webinar page: this feature may need to be tested before implemented. I'm not sure how HUB Spot tracks users / how we would hide the form if the user is "known" to HUB Spot. How are cookies managed for each video? Is it a one-and-done approach, or does the user have to signup (with HUB Spot) for each individual webinar?
+- Interactive transcript: is this a feature of the Wistia player, or something that would need to be built from scratch?
+- Become a partner and partner detail view are empty in the provided wires
 
 Content types:
 1. Pages
@@ -23,6 +26,16 @@ Content types:
 1. Authors (content authors)
 1. Testimonials
 1. Presenters / employees (for webinar landing pages)
+1. Partners
+
+Integrations
+1. Kentico Cloud
+1. Wistia for video hosting
+1. HUB Spot for user tracking
+1. Unknown for email management (sending / form submissions)
+1. Unknown for email list management
+1. Disqus for video comments
+
 
 
 1:00pm. call with Shauna with questions for the demo.
