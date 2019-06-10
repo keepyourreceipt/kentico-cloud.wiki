@@ -20,6 +20,9 @@
 - Become a partner and partner detail view are empty in the provided wires
 - How are events managed (seen on the company overview wires)? Is this a third-party integration, of something managed on-site? 
 - Career has a reference to k.com: is this something that we would be linking the user out to? Or is this an API integration to serve the form to the user?
+- The wires include a look for the trial signup process: this currently appears to be on a different URL (app. sub-domain), what is the scope of work and deliverable for app. sub-domain wires?
+- Technical requirements: I'm not sure what #3 under Customization is referring to: "social posts can be designated for relevant pages"
+- If Disqus embed is being served via iframe, we may not have access to adjust styles: this will need additional review
 
 
 Content types:
